@@ -1,0 +1,15 @@
+# Secrets — the real secrets.h (hotspot credentials + Anthropic API key) stays
+# on the ESP32 and this machine only. Only secrets.h.example is tracked.
+**/secrets.h
+
+# Build outputs
+*.8xp
+*.bin
+*.elf
+*.map
+build/
+bin/
+obj/
+
+# Local tool state
+.claude/settings.local.json
