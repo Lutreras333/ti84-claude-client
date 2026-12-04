@@ -1,9 +1,9 @@
 /*
  * CLAUDE — TI-84 Plus CE chat client for the ESP32 Claude bridge
  *
- * The calculator acts as USB host: plug the ESP32 devkit in through a
- * mini-USB OTG adapter and this program drives the board's CP210x/CH340
- * USB-serial chip at 115200 baud via the CE toolchain's srldrvce driver.
+ * The calculator acts as USB host: plug a native-USB ESP32 (or an FT232
+ * adapter) in through a mini-USB OTG adapter and this program drives it
+ * at 115200 baud via the CE toolchain's srldrvce driver.
  *
  * Protocol (see firmware/ti84-claude-bridge/ti84-claude-bridge.ino):
  *   send:    one line of text = a prompt for Claude

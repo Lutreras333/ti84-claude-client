@@ -1,13 +1,16 @@
 # TI-84 Claude Client
 
+This is the client for a real TI-84 Plus CE. A separate DIY device, not a TI-84, lives in
+[ti84-ai](https://github.com/Lutreras333/ti84-ai).
+
 Claude on a TI-84 Plus CE graphing calculator. The goal: type a question on
 the calculator keypad and read the answer as it streams onto the calculator
 screen, over a phone hotspot.
 
-**Status: in progress, not yet running end to end.** The ESP32 firmware, the
-calculator program and the serial protocol between them are written. I am
-bringing them up together on my own calculator now. This page will say so,
-with a photo, when a full question-and-answer round trip works.
+**Status: in progress, not yet running.** The ESP32 firmware, the calculator
+program and the serial protocol between them are written. Nothing has been
+compiled or run on hardware yet. This page will say so, with a photo, when a
+full question-and-answer round trip works.
 
 The calculator cannot reach Wi-Fi on its own, so an ESP32 dev board acts as a
 bridge: the calculator drives the ESP32 over USB serial, and the ESP32 joins
